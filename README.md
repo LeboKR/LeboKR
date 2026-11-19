@@ -10,7 +10,7 @@
 
 # 🔭I'm currently...
  * Studying for a degree in Mathematical and Computer Science.
- * Building a webapp that allows small - medium sized businesses to manage their finances better for less.
+ * Building a webapp that allows healthcare centers manage their queues by optimizing wait time.
  * Learning Machine Learning to minimize API calling costs and have a more custom AI models for my projects.
 
 # 💬More about me:
