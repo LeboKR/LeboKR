@@ -23,7 +23,7 @@
 * I am the first in my lineage to study at university.
 * I stream video games on the weekends to not lose my edge.😄
 
-# Reach me:
+# Let's get in touch:
 * LinkedIn: https://linkedin.com/in/lebohang-rachomanyane/
 * Email : leborachomanyane@gmail.com
   <!--
